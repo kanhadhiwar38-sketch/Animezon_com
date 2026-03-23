@@ -1,0 +1,5 @@
+{
+  "name": "GitDash",
+  "description": "A responsive web application to create and manage GitHub repositories, upload files, and extract ZIPs directly to GitHub.",
+  "requestFramePermissions": []
+}
